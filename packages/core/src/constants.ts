@@ -1,0 +1,9 @@
+export const MONITORING_QUEUE_NAME = "endpoint-checks";
+export const CHECK_JOB_NAME = "run-check";
+export const SCHEDULER_PREFIX = "endpoint:";
+export const MAX_REDIRECTS = 3;
+export const MAX_RESPONSE_READ_BYTES = 64 * 1024;
+export const MAX_BODY_PREVIEW_BYTES = 1024;
+export const MIN_SAMPLES_FOR_SCORE = 10;
+export const ANOMALY_MIN_BASELINE = 30;
+export const ANOMALY_Z_THRESHOLD = 3;

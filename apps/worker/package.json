@@ -1,0 +1,21 @@
+{
+  "name": "@observatory/worker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@observatory/core": "*",
+    "@prisma/client": "5.22.0",
+    "bullmq": "5.34.8",
+    "ioredis": "5.4.1",
+    "tsx": "4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.5",
+    "typescript": "5.7.2"
+  }
+}

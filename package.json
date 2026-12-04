@@ -1,0 +1,30 @@
+{
+  "name": "api-behavior-observatory",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev -w @observatory/web",
+    "dev:worker": "npm run dev -w @observatory/worker",
+    "build": "npm run build -w @observatory/web",
+    "lint": "npm run lint -w @observatory/web",
+    "typecheck": "npm run typecheck -ws --if-present",
+    "db:generate": "prisma generate",
+    "db:migrate:dev": "prisma migrate dev",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:studio": "prisma studio",
+    "test": "npm run test -w @observatory/core",
+    "start:worker": "npm run start -w @observatory/worker",
+    "start:combined": "node scripts/start-combined.mjs"
+  },
+  "devDependencies": {
+    "prisma": "5.22.0",
+    "typescript": "5.7.2"
+  }
+}
